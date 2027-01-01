@@ -43,6 +43,16 @@
 - [更多数学资料-(大学数学网)](http://www.dxsx.net/index.php)
 
 
+## 高中其他科目（人教版 / 统编版）
+
+以下目录已收录高中语文、英语、思想政治、历史、地理教材；数学见上方“高中数学”。
+
+- [语文（统编版）](https://github.com/TapXWorld/ChinaTextbook/tree/master/%E9%AB%98%E4%B8%AD/%E8%AF%AD%E6%96%87/%E7%BB%9F%E7%BC%96%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE)
+- [英语（人教版）](https://github.com/TapXWorld/ChinaTextbook/tree/master/%E9%AB%98%E4%B8%AD/%E8%8B%B1%E8%AF%AD/%E4%BA%BA%E6%95%99%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE)
+- [思想政治（统编版）](https://github.com/TapXWorld/ChinaTextbook/tree/master/%E9%AB%98%E4%B8%AD/%E6%80%9D%E6%83%B3%E6%94%BF%E6%B2%BB/%E7%BB%9F%E7%BC%96%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE)
+- [历史（统编版）](https://github.com/TapXWorld/ChinaTextbook/tree/master/%E9%AB%98%E4%B8%AD/%E5%8E%86%E5%8F%B2/%E7%BB%9F%E7%BC%96%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE)
+- [地理（人教版）](https://github.com/TapXWorld/ChinaTextbook/tree/master/%E9%AB%98%E4%B8%AD/%E5%9C%B0%E7%90%86/%E4%BA%BA%E6%95%99%E7%89%88-%E4%BA%BA%E6%B0%91%E6%95%99%E8%82%B2%E5%87%BA%E7%89%88%E7%A4%BE)
+
 ##
 
 ## 问题：如何合并被拆分的文件？
